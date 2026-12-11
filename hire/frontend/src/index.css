@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body, #root { min-height: 100%; }
+body {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #0b0b0f;
+  background: linear-gradient(180deg, #d9dde5 0%, #c7cdda 55%, #b8c0d6 100%);
+  background-attachment: fixed;
+}
+*:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+.skeleton { @apply animate-pulse rounded-xl bg-slate-200/80; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
